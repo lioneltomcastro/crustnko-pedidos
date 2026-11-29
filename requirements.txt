@@ -1,0 +1,4 @@
+streamlit>=1.44
+gspread>=6.0
+pandas
+tzdata
